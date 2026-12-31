@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node src/server.ts"
+    "start": "node src/server.ts",
+    "start:broken": "node src/server.ts --broken"
   }
 }
