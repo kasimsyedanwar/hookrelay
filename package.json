@@ -1,0 +1,16 @@
+{
+  "name": "hookrelay",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.8.1",
+  "engines": {
+    "node": "24.x"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "7.1.2"
+  },
+  "scripts": {
+    "check": "tsc --project tsconfig.json"
+  }
+}
